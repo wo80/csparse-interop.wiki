@@ -1,43 +1,18 @@
-Results for `benchmark.exe --test`:
-```
-Running tests (Double) ... [N = 1000]
+Results for `benchmark.exe --test 2500 0.005`:
 
-Testing CSparse.NET Cholesky (symmetric)  0.137s
-Testing CSparse.NET LU                    0.567s
-Testing CSparse.NET LU (symmetric)        0.262s
-Testing CSparse.NET QR                    0.436s
-Testing CSparse.NET QR (symmetric)        0.384s
-Testing UMFPACK                           0.094s
-Testing UMFPACK (symmetric)               0.052s
-Testing CHOLMOD (symmetric)               0.030s
-Testing SPQR                              0.268s
-Testing SPQR (symmetric)                  0.248s
-Testing SuperLU                           0.089s
-Testing SuperLU (symmetric)               0.049s
-Testing PARDISO                           0.078s
-Testing PARDISO (symmetric)               0.026s
-Testing ARPACK                            0.008s
-Testing FEAST                             0.083s
+| Name      | real/symmetric  | real    | complex/hermitian  | complex    |
+|----------:|----------:|--------:|------------:|-----------:|
+| Cholesky (CSparse.NET) | 0.929s |      - |  1.164s |       - |
+| LU (CSparse.NET)       | 1.966s | 4.349s |  2.571s |  6.022s |
+| QR (CSparse.NET)       | 5.439s | 5.378s | 10.809s | 10.947s |
+| UMFPACK                | 0.360s | 0.484s |  0.866s |  1.291s |
+| CHOLMOD                | 0.199s |      - |  0.588s |       - |
+| SPQR                   | 3.027s | 2.971s |  9.224s |  9.256s |
+| SuperLU                | 0.290s | 1.064s |  0.832s |  3.082s |
+| PARDISO                | 0.165s | 0.346s |  0.387s |  0.800s |
 
-Running tests (Complex) ... [N = 1000]
+## CUDA
 
-Testing CSparse.NET Cholesky (symmetric)  0.163s
-Testing CSparse.NET LU                    0.669s
-Testing CSparse.NET LU (symmetric)        0.333s
-Testing CSparse.NET QR                    0.941s
-Testing CSparse.NET QR (symmetric)        0.846s
-Testing UMFPACK                           0.223s
-Testing UMFPACK (symmetric)               0.138s
-Testing CHOLMOD (symmetric)               0.074s
-Testing SPQR                              0.850s
-Testing SPQR (symmetric)                  0.783s
-Testing SuperLU                           0.247s
-Testing SuperLU (symmetric)               0.128s
-Testing PARDISO                           0.089s
-Testing PARDISO (symmetric)               0.060s
-Testing ARPACK                            0.017s
-Testing FEAST                             0.192s
-```
 Results for `benchmark.exe --cuda`:
 ```
 Running CUDA tests (Double) ... [N = 1000]
