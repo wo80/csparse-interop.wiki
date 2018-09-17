@@ -4,7 +4,7 @@ A free community license for Intel's Math Kernel Library is available at https:/
 
 The MKL solvers in this project depend on the following shared libraries to be available:
 
-For `x64`:
+For `x86`:
  * libiomp5md.dll
  * mkl_core.dll
  * mkl_intel_thread.dll
@@ -12,7 +12,7 @@ For `x64`:
  * mkl_rt.dll
  * mkl_sequential.dll
 
-For `x86`:
+For `x64`:
  * libiomp5md.dll
  * mkl_core.dll
  * mkl_def.dll
