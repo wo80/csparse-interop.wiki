@@ -1,3 +1,4 @@
+Results for `benchmark.exe --test`:
 ```
 Running tests (Double) ... [N = 1000]
 
@@ -37,23 +38,17 @@ Testing PARDISO (symmetric)               0.060s
 Testing ARPACK                            0.017s
 Testing FEAST                             0.192s
 ```
-
+Results for `benchmark.exe --cuda`:
 ```
 Running CUDA tests (Double) ... [N = 1000]
 
-Testing CUDA Cholesky (symmetric)         0.208s
-   GPU factorization time:                0.017s
-Testing CUDA QR                           0.242s
-   GPU factorization time:                0.026s
-Testing CUDA QR (symmetric)               0.231s
-   GPU factorization time:                0.024s
+Testing CUDA Cholesky (symmetric)         0.208s  [GPU 0.017s]
+Testing CUDA QR                           0.242s  [GPU 0.026s]
+Testing CUDA QR (symmetric)               0.231s  [GPU 0.024s]
 
 Running CUDA tests (Complex) ... [N = 1000]
 
-Testing CUDA Cholesky (symmetric)         0.098s
-   GPU factorization time:                0.017s
-Testing CUDA QR                           0.390s
-   GPU factorization time:                0.026s
-Testing CUDA QR (symmetric)               0.358s
-   GPU factorization time:                0.025s
+Testing CUDA Cholesky (symmetric)         0.098s  [GPU 0.017s]
+Testing CUDA QR                           0.390s  [GPU 0.026s]
+Testing CUDA QR (symmetric)               0.358s  [GPU 0.025s]
 ```
