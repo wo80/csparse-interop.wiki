@@ -1,3 +1,4 @@
+```
 Running tests (Double) ... [N = 1000]
 
 Testing CSparse.NET Cholesky (symmetric) ... [0.137s] OK
@@ -35,13 +36,9 @@ Testing PARDISO ... [0.089s] OK
 Testing PARDISO (symmetric) ... [0.060s] OK
 Testing ARPACK ... [0.017s] OK
 Testing FEAST ... [0.192s] OK
+```
 
-Done.
-
-
--------------------------
-
-
+```
 Running CUDA tests (Double) ... [N = 1000]
 
 Testing CUDA Cholesky (symmetric) ... [0.208s] OK
@@ -59,5 +56,4 @@ Testing CUDA QR ... [0.390s] OK
    GPU factorization time: 0.026s
 Testing CUDA QR (symmetric) ... [0.358s] OK
    GPU factorization time: 0.025s
-
-Done.
+```
