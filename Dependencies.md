@@ -1,6 +1,6 @@
 ## Intel MKL
 
-A free community license for Intel's Math Kernel Library is available at https://software.intel.com/en-us/performance-libraries.
+A free community license for Intel's Math Kernel Library is available at https://software.intel.com/en-us/performance-libraries. Also see [Intel's license FAQ](https://software.intel.com/en-us/mkl/license-faq).
 
 The MKL solvers in this project depend on the following shared libraries to be available:
 
