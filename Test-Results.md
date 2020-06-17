@@ -1,15 +1,15 @@
 Results for `benchmark.exe --test 2500 0.005`:
 
-| Name      | real/symmetric  | real    | complex/hermitian  | complex    |
+| Name      | real  | symmetric    | complex  | hermitian    |
 |----------:|----------:|--------:|------------:|-----------:|
-| Cholesky (CSparse.NET) | 0.929s |      - |  1.164s |       - |
-| LU (CSparse.NET)       | 1.966s | 4.349s |  2.571s |  6.022s |
-| QR (CSparse.NET)       | 5.439s | 5.378s | 10.809s | 10.947s |
-| UMFPACK                | 0.360s | 0.484s |  0.866s |  1.291s |
-| CHOLMOD                | 0.199s |      - |  0.588s |       - |
-| SPQR                   | 3.027s | 2.971s |  9.224s |  9.256s |
-| SuperLU                | 0.290s | 1.064s |  0.832s |  3.082s |
-| PARDISO                | 0.165s | 0.346s |  0.387s |  0.800s |
+| Cholesky (CSparse.NET) |      - | 0.929s |       - |  1.164s |
+| LU (CSparse.NET)       | 4.349s | 1.966s |  6.022s |  2.571s |
+| QR (CSparse.NET)       | 5.378s | 5.439s | 10.947s | 10.809s |
+| UMFPACK                | 0.676s | 0.414s |  1.388s |  1.022s |
+| CHOLMOD                |      - | 0.238s |       - |  0.576s |
+| SPQR                   | 2.971s | 3.027s |  9.256s |  9.224s |
+| SuperLU                | 1.540s | 0.339s |  4.333s |  0.985s |
+| PARDISO                | 0.331s | 0.105s |  0.645s |  0.272s |
 
 ## CUDA
 
