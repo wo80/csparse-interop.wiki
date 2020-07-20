@@ -2,14 +2,17 @@ Results for `benchmark.exe --test 2500 0.005`:
 
 | Name      | real  | symmetric    | complex  | hermitian    |
 |----------:|----------:|--------:|------------:|-----------:|
-| Cholesky (CSparse.NET) |      - | 0.929s |       - |  1.164s |
-| LU (CSparse.NET)       | 4.349s | 1.966s |  6.022s |  2.571s |
-| QR (CSparse.NET)       | 5.378s | 5.439s | 10.947s | 10.809s |
-| UMFPACK                | 0.676s | 0.414s |  1.388s |  1.022s |
-| CHOLMOD                |      - | 0.238s |       - |  0.576s |
-| SPQR                   | 2.971s | 3.027s |  9.256s |  9.224s |
-| SuperLU                | 1.540s | 0.339s |  4.333s |  0.985s |
-| PARDISO                | 0.331s | 0.105s |  0.645s |  0.272s |
+| Cholesky (CSparse.NET) |      - | 0.793s |       - |  1.006s |
+| LU (CSparse.NET)       | 3.438s | 1.604s |  4.846s |  2.435s |
+| QR (CSparse.NET)       | 4.419s | 4.379s |  9.034s |  8.783s |
+| Cholesky (CXSparse)   |      - | 0.302s |       - |  0.770s |
+| LU (CXSparse)         | 1.906s | 0.854s |  4.056s |  1.773s |
+| QR (CXSparse)         | 3.177s | 3.250s |  8.262s |  8.011s |
+| UMFPACK                | 0.464s | 0.359s |  0.989s |  0.919s |
+| CHOLMOD                |      - | 0.189s |       - |  0.413s |
+| SPQR                   | 2.265s | 2.214s |  7.699s |  7.762s |
+| SuperLU                | 0.770s | 0.260s |  2.272s |  0.741s |
+| PARDISO                | 0.343s | 0.094s |  0.390s |  0.216s |
 
 ## CUDA
 
