@@ -1,6 +1,6 @@
 ## Intel MKL
 
-A free community license for Intel's Math Kernel Library is available at https://software.intel.com/en-us/performance-libraries. Also see [Intel's license FAQ](https://software.intel.com/en-us/mkl/license-faq). Additionally, a Nuget package is available: [intelmkl.redist.win-x64](https://www.nuget.org/packages/intelmkl.redist.win-x64/).
+A free community license for Intel's Math Kernel Library is available at https://software.intel.com/en-us/performance-libraries. Also see [Intel's license FAQ](https://software.intel.com/en-us/mkl/license-faq). Additionally, Nuget packages are available: [intelmkl.redist.win-x64](https://www.nuget.org/packages/intelmkl.redist.win-x64/), [intelopenmp.redist.win](https://www.nuget.org/packages/intelopenmp.redist.win/)
 
 The MKL solvers in this project depend on the following shared libraries to be available:
 
