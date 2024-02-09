@@ -1,4 +1,4 @@
-Results for `CSparse.Interop.Tests.exe --size 2500 --density 0.005` (AMD Ryzen 3600, .NET 8.0):
+Results for `CSparse.Interop.Tests.exe --size 2500 --density 0.005` (AMD Ryzen 3600, .NET 8):
 
 | Name      | real  | symmetric    | complex  | hermitian    |
 |----------:|----------:|--------:|------------:|-----------:|
